@@ -1,6 +1,16 @@
 {
   "owner": "actions",
   "repo": "create-github-app-token",
-  "version": "",
-  "url": "https://github.com/actions/create-github-app-token"
+  "version": "v3.5.0",
+  "commit_sha": "acaece7d8da19e4b5d04e168913c70a76932682e",
+  "url": "https://github.com/actions/create-github-app-token",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/actions/create-github-app-token/v3.5.0/sha256-48baa0fac2f91ca0ab7cbe6a14068066ade4d92260e18f77fa8cc9f5ddcd19b1.tar.gz",
+    "sha256": "48baa0fac2f91ca0ab7cbe6a14068066ade4d92260e18f77fa8cc9f5ddcd19b1",
+    "size_bytes": 419922
+  }
 }
